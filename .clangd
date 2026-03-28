@@ -1,0 +1,8 @@
+# .clangd
+If:
+  PathMatch: .*\.cu
+CompileFlags:
+  Add:
+    - -xcuda
+    - --cuda-gpu-arch=sm_86
+    - --cuda-path=/opt/cuda
